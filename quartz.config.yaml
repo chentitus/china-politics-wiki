@@ -14,7 +14,6 @@ configuration:
     - .obsidian
     - wiki/index.md
     - wiki/log.md
-    - wiki/overview.md
     - wiki/synthesis.md
     - tags
   theme:
