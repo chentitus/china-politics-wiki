@@ -26,6 +26,8 @@ jobs:
           node-version: 22
       - name: Install Dependencies
         run: npm ci
+      - name: Initialize Quartz
+        run: npx quartz create -t obsidian -X new -b chentitus.github.io/china-politics-wiki -l shortest
       - name: Build Quartz
         run: npx quartz build
       - name: Upload artifact
